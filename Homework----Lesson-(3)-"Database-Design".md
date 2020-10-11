@@ -9,6 +9,10 @@ Create a database design for his blog."
 
 ![Database Design "Blog"](https://www.verena.dev/sn-wd02/lesson03-homework/databasedesign-blog.png)
 
+--------------------------------------------------------------------------------------------------------------------------
+
 ### Movie Database
 
 "An avid movie collector Jennie would like to have a movie database. She'd like to have an option to mark some movies as "seen". She'd also like to get some more information from the database, like film studios, actors, directors and movie genres. Create a movie database design that will operate with all these data."
+
+![Database Design "Movie Database"](https://www.verena.dev/sn-wd02/lesson03-homework/databasedesign-moeviedatabase.png)
